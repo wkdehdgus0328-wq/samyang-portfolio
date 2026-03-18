@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="ko" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>장동현 | 삼양식품 Global Trade Marketing Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700;800&display=swap");
+        @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+        :root {
+            --sk-black: #000000;
+            --sk-white: #FFFFFF;
+            --sk-grey: #F5F5F5;
+            --sk-border: #EEEEEE;
+        }
+
+        body {
+            font-family: "Pretendard", sans-serif;
+            background-color: var(--sk-white);
+            color: var(--sk-black);
+            letter-spacing: -0.03em;
+        }
+
+        .font-inter {
+            font-family: "Inter", sans-serif;
+            letter-spacing: 0.05em;
+        }
+
+        .text-accent {
+            color: var(--sk-black);
+        }
+
+        .bg-accent {
+            background-color: var(--sk-black);
+        }
+
+        .border-accent {
+            border-color: var(--sk-black);
+        }
+
+        .cyber-card {
+            background: var(--sk-white);
+            border: 1px solid var(--sk-border);
+            transition: all 0.3s ease;
+            box-shadow: none;
+        }
+
+        .cyber-card:hover {
+            border-color: var(--sk-black);
+            transform: translateY(-2px);
+        }
+
+        .accordion-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.3s ease-in-out;
+        }
+
+        .accordion-content>div {
+            overflow: hidden;
+        }
+
+        .accordion-item.active .accordion-content {
+            grid-template-rows: 1fr;
+        }
+
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--sk-grey);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #CCCCCC;
+            border-radius: 0px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--sk-black);
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .section-padding {
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+        }
+
+        .sk-border {
+            border-color: var(--sk-border);
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-[#E60012] selection:text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-inter font-extrabold text-xl tracking-tight text-black uppercase">Donghyun <span
+                    class="text-accent underline decoration-1 underline-offset-4">Jang</span></span>
+            <div
+                class="hidden md:flex space-x-8 text-[10px] font-inter tracking-[0.2em] text-gray-400 font-bold uppercase">
+                <a href="#intro" class="hover:text-[#E60012] transition">01. Intro</a>
+                <a href="#crm" class="hover:text-[#E60012] transition">02. Channel Promotion</a>
+                <a href="#frontline" class="hover:text-[#E60012] transition">03. Trade Marketing</a>
+                <a href="#ai-ops" class="hover:text-[#E60012] transition">04. Market Insights</a>
+                <a href="#archive" class="hover:text-[#E60012] transition">05. Operation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- [Intro] Hero Section -->
+    <section id="intro"
+        class="pt-32 pb-20 px-6 max-w-7xl mx-auto min-h-screen flex flex-col justify-center border-b border-gray-100">
+        <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+            <div
+                class="w-48 h-48 md:w-72 md:h-72 flex-shrink-0 overflow-hidden border border-gray-100 sk-border rounded-none p-1 bg-white relative">
+                <img src="./assets/profile.jpg" class="w-full h-full object-cover  transition duration-700"
+                    alt="프로필 사진" />
+            </div>
+
+            <div class="flex-1 space-y-8">
+                <div
+                    class="inline-block px-3 py-1 bg-[#E60012] text-white text-[9px] font-inter font-bold tracking-[0.3em] uppercase mb-2">
+                    Samyang Foods Trade Marketing Candidate
+                </div>
+
+                <h1
+                    class="text-4xl md:text-5xl lg:text-7xl font-extrabold text-black leading-[1.1] tracking-tighter break-keep">
+                    글로벌 채널 파트너십과 데이터 기반의 GTM 전략으로,<br />
+                    삼양식품의 <span class="underline decoration-1 underline-offset-8 decoration-[#E60012]">9억 불 수출 신화</span>를 가속합니다.
+                </h1>
+
+                <p class="text-xl text-gray-600 leading-relaxed max-w-2xl font-light break-keep">
+                    40여 개 브랜드의 소비재 데이터를 분석한 통찰력과, 100% 글로벌 영어 환경 및 오프라인 리테일 현장에서 벤더사를 직접 움직인 크로스펑셔널 리더십을 갖춘 채널 영업 전략가 장동현입니다.
+                </p>
+
+                <div
+                    class="flex items-center gap-6 text-[10px] font-bold text-gray-400 pt-4 font-inter tracking-[0.2em] uppercase">
+                    <span class="text-black">Channel Strategy</span>
+                    <span class="w-1 h-1 bg-[#E60012] rounded-full"></span>
+                    <span class="text-black">Trade Marketing</span>
+                    <span class="w-1 h-1 bg-[#E60012] rounded-full"></span>
+                    <span class="text-black">Global GTM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- [Main 2] Data-Driven CRM -->
+    <section id="crm" class="py-24 px-6 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16 flex flex-col md:flex-row justify-between items-end gap-6">
+                <div>
+                    <span class="text-[#E60012] font-inter font-bold text-[9px] tracking-[0.3em] block mb-3 uppercase">02. Channel Promotion & Sales Strategy</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-black tracking-tighter">
+                        데이터 기반 소비재 마케팅 최적화 및 프로모션 기획
+                    </h2>
+                    <p class="text-gray-600 mt-6 max-w-3xl text-sm leading-relaxed font-light break-keep">
+                        글로벌 식품 시장에서의 성패는 현지 소비자의 행동 데이터 분석과 정교한 프로모션에서 갈립니다. 40여 개 브랜드의 세일즈 데이터를 분석하여 구매 주기를 타겟팅하고, 채널 특성에 맞춘 캠페인 전략을 실행하여 세일즈 성과(ROAS)를 극대화했습니다.
+                    </p>
+                </div>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Segment 1: Beauty R사 -->
+                <div
+                    class="cyber-card flex flex-col md:flex-row border border-gray-100 overflow-hidden bg-white sk-border mb-12">
+                    <div
+                        class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-r border-gray-100 bg-gray-50 grid grid-cols-2 gap-px">
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                            <img src="./assets/img_crm_beauty_r.png"
+                                class="w-full h-full object-contain transition duration-700"
+                                alt="Beauty R사 CRM 모바일 화면 1" />
+                        </div>
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                            <img src="./assets/img_crm_beauty_r2.jpg"
+                                class="w-full h-full object-contain transition duration-700"
+                                alt="Beauty R사 CRM 상세 결과 2" />
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                        <h3 class="font-bold text-2xl text-black mb-6 tracking-tight">
+                            코호트 기반 초개인화 멤버십 여정 및 리텐션 최적화
+                            <span
+                                class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">Beauty
+                                R사 Case Study</span>
+                        </h3>
+                        <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                             <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Strategy:</strong> 무분별한 일괄 발송으로 인한 유저 피로도 및 이탈 문제 해결을 위해 다이렉트 채널 타겟팅 전략 수립.</p>
+                            <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong> 우측 데이터와 같이 파편화된 발송 기준으로 인한 고객 피로도를 확인했습니다. 이를 해결하기 위해 단순한 메시지 발송에 그치지 않고, 좌측 화면처럼 고객군을 3개 코호트(신규/관심/이탈)로 정밀 분류했습니다. 나아가 타겟별 노출 주기를 제어하는 <strong>'피로도 3일 캡(Cap)' 정책을 세우고, 맞춤형 채널 프로모션 가이드를 확립하여 실무에 정착</strong>시켰습니다.</p>
+                            <p class="pt-4 border-t border-gray-100"><strong class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong> 타겟 맞춤형 프로모션 전개로 캠페인 클릭률 400% 증가 및 ROAS 985% 상승 지표 달성.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Segment 2: Fashion L사 -->
+                <div
+                    class="cyber-card flex flex-col md:flex-row-reverse border border-gray-100 overflow-hidden bg-white sk-border mb-12">
+                    <div
+                        class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-l border-gray-100 bg-gray-50 grid grid-cols-2 gap-px">
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                            <img src="./assets/img_crm_fashion_l.png"
+                                class="w-full h-full object-contain  transition duration-700" alt="Fashion L사 CRM 1" />
+                        </div>
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                            <img src="./assets/img_crm_fashion_l2.jpg"
+                                class="w-full h-full object-contain  transition duration-700" alt="Fashion L사 CRM 2" />
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                        <h3 class="font-bold text-2xl text-black mb-6 tracking-tight">
+                            VOC 채널 최적화 및 이탈 방지
+                            <span
+                                class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">Fashion
+                                L사 Case Study</span>
+                        </h3>
+                        <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                            <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Strategy:</strong> 장바구니 및 결제 페이지 등 핵심 퍼널에서의 이탈률(60%) 파악 및 리텐션 방어 기획.</p>
+                            <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong> 우측 데이터 표에서 이탈이 심한 '1회/미구매 고객'의 행동을 역추적했습니다. 이를 바탕으로 중앙의 레퍼런스와 같이 [1차] 방문 상품 썸네일 노출 ➔ [2차] 리마인드 ➔ [3차] 종료 임박 알림으로 이어지는 <strong>3단계 넛지(Nudge) 시나리오를 '채널 프로모션 가이드'로 직접 설계하고 배포</strong>하여, 부서 간 혼선 없이 안정적인 리텐션 관리가 가능하도록 구조화했습니다.</p>
+                            <p class="pt-4 border-t border-gray-100"><strong class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong> 전체 기간 미구매 이탈률 60% → 47.5% 대폭 완화 및 핵심 타겟 재구매율 8% 상승.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Segment 3: Health G사 -->
+                <div
+                    class="cyber-card flex flex-col md:flex-row border border-gray-100 overflow-hidden bg-white sk-border">
+                    <div
+                        class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-r border-gray-100 bg-gray-50 grid grid-cols-2 gap-px">
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                            <img src="./assets/img_crm_health_g.png"
+                                class="w-full h-full object-contain  transition duration-700" alt="Health G사 CRM 1" />
+                        </div>
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                            <img src="./assets/img_crm_health_2.png"
+                                class="w-full h-full object-contain  transition duration-700" alt="Health G사 CRM 2" />
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                        <h3 class="font-bold text-2xl text-black mb-6 tracking-tight">
+                            온사이트 경험 최적화 및 셀프서브 유도
+                            <span
+                                class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">Health/Supplement
+                                G사</span>
+                        </h3>
+                        <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                            <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Strategy:</strong> 신규 유입 고객의 구매 전환 단절 원인 파악 및 온사이트(On-site) 셀프서브 구매 유도 기획.</p>
+                            <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong> 단순 브랜딩 팝업을 걷어내고, 이탈 직전 찰나를 캐치하는 조건부 트리거 및 알고리즘 상품 추천 설계.</p>
+                            <p class="pt-4 border-t border-gray-100"><strong class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong> ROAS 300% → 500% 상승 및 전체 이탈률 12.5%p 감소.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [Main 3] Retail Excellence -->
+    <section id="frontline" class="py-24 px-6 max-w-7xl mx-auto border-b border-gray-100 bg-white">
+        <div class="mb-16">
+            <span class="text-[#E60012] font-inter font-bold text-[9px] tracking-[0.3em] block mb-3 uppercase">03. Global Trade Marketing & Partnership</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-black tracking-tighter">
+                글로벌 채널 파트너십 구축 및 GTM 실행력
+            </h2>
+            <p class="text-gray-600 mt-6 max-w-2xl text-sm leading-relaxed font-light break-keep">
+                완벽한 전략도 현장의 파트너들을 움직이지 못하면 무용지물입니다. 100% 비즈니스 영어 환경에서의 소통 역량과, 다양한 이해관계자(내부 임원진, 현지 벤더사)를 설득하여 파이프라인을 확장하는 글로벌 Trade Marketing 역량을 증명합니다.
+            </p>
+        </div>
+
+        <div class="space-y-8">
+            <div class="cyber-card flex flex-col md:flex-row border border-gray-100 overflow-hidden bg-white sk-border">
+                <div class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-r border-gray-100 bg-gray-50 grid grid-cols-2 gap-px">
+                    <div class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                        <img src="./assets/stanley_ref_1.jpg" class="w-full h-full object-contain transition duration-700" alt="스탠리 프로모션 기획안" />
+                    </div>
+                    <div class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                        <img src="./assets/stanley_ref_2.jpg" class="w-full h-full object-cover transition duration-700" alt="스탠리 데모존 현장" />
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                    <h3 class="font-bold text-2xl text-black border-l-4 border-black pl-5 tracking-tight mb-6">
+                        O2O 캠페인 기획 및 리테일 파트너십 구축
+                        <span class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">스탠리 블랙앤데커 디월트 체험센터</span>
+                    </h3>
+                    <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                        <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Strategy:</strong> 오프라인 체험센터의 방문자 수 정체를 타개하고, 리테일 파트너(벤더사)와의 협력을 통해 온·오프라인을 잇는 유효 고객 파이프라인 구축.</p>
+                        <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong> 우측 현장 사진과 같이 오프라인 센터의 현장 VOC를 수집하여 타겟 니즈를 파악했습니다. 이를 기반으로 좌측의 기획안처럼 <strong>부장님, 대리님과 긴밀하게 협업하여 내부 임원진 및 현지 벤더사를 직접 설득했으며, 채널 특성에 맞춘 O2O 프로모션 실행을 주도</strong>했습니다.</p>
+                        <p class="pt-4 border-t border-gray-100"><strong class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong> 유효 파이프라인 1.2k 증대 달성 및 다양한 이해관계자를 조율하는 크로스펑셔널(Cross-functional) 협업 성과 창출.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cyber-card flex flex-col md:flex-row-reverse border border-gray-100 overflow-hidden bg-white sk-border">
+                <div class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-l border-gray-100 bg-gray-50 grid grid-cols-2 gap-px">
+                    <div class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                        <img src="./assets/ikea_ref_1.jpg" class="w-full h-full object-contain transition duration-700" alt="IKEA 직원증" />
+                    </div>
+                    <div class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                        <img src="./assets/ikea_ref_2.jpg" class="w-full h-full object-cover transition duration-700" alt="IKEA 매장 현장" />
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                    <h3 class="font-bold text-2xl text-black border-l-4 border-[#0051BA] pl-5 tracking-tight mb-6">
+                        글로벌 고객 직접 응대 및 오퍼레이션 시스템화
+                        <span class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">캐나다 이케아 (IKEA Canada)</span>
+                    </h3>
+                    <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                        <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Strategy:</strong> 100% 영어 환경의 글로벌 리테일 매장에서 다국적 고객의 만족도를 높이고, 비효율적인 물류 동선 및 재고 관리 병목 현상 개선.</p>
+                        <p><strong class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong> 좌측 직원증과 같이 실제 캐나다 현지에서 근무하며 <strong>다국적 고객의 현장 문의를 100% 비즈니스 영어로 대면 해결</strong>했습니다. 또한 우측 매장 사진과 같은 리테일 환경에서 비효율적인 물류 동선을 개선하기 위해 <strong>'물리적 기준선(Red Line)' 정책을 단독 제안하고 시스템화</strong>하여 현장 오퍼레이션을 최적화했습니다.</p>
+                        <p class="pt-4 border-t border-gray-100"><strong class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong> 비즈니스 영어 환경에서의 위기 대처 능력 입증 및 불필요한 낭비 시간을 전면 제거하는 실무 오퍼레이션 효율화 달성.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [Main 1 (Elevated)] AI-Driven CX Operations -->
+    <section id="ai-ops" class="py-24 px-6 border-b border-gray-100 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16">
+                <span class="text-[#E60012] font-inter font-bold text-[9px] tracking-[0.3em] block mb-3 uppercase">04. Global Market Insights</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-black mb-6 tracking-tighter">
+                    글로벌 트렌드 선점을 위한 데이터 분석 파이프라인
+                </h2>
+                <p class="text-gray-600 max-w-3xl text-sm leading-relaxed font-light">
+                    글로벌 권역(EU/MEA/CIS/SA)별로 급변하는 K-Food 트렌드를 직감이 아닌 데이터로 선점해야 합니다. 방대한 해외 커뮤니티 및 이커머스 데이터를 AI와 연동하여 실시간으로 인사이트를 추출하는 파이프라인을 구축했습니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                <!-- Ops 1: CSS Management -->
+                <div class="cyber-card p-8 md:p-10 flex flex-col h-full bg-white sk-border">
+                    <h3 class="text-xl font-bold text-black mb-2 flex justify-between items-center tracking-tight">
+                        글로벌 마켓 Data Intelligence 및 자율형 AI 파이프라인 구축
+                        <span
+                            class="text-[9px] font-inter text-gray-400 border border-gray-100 px-2 py-1 uppercase tracking-wider">PickPilot</span>
+                    </h3>
+                    <p
+                        class="text-black text-[10px] font-inter font-bold tracking-[0.2em] uppercase mb-4 border-b border-gray-100 pb-4">
+                        Agentic Workflow & Automation
+                    </p>
+                    <div
+                        class="bg-gray-50 border border-gray-100 p-5 mb-8 rounded-none space-y-3 text-[13px] text-gray-600 font-light">
+                        <p><strong class="text-black font-inter tracking-wider uppercase text-[11px]">Background & Goal:</strong>
+                            삼양식품을 비롯한 글로벌 FMCG 리딩 기업은 최신 고객의 반응과 뷰티/소비재 시장 동향을 파악해 선제적으로 세일즈 전략을 수립해야 합니다. 이에 글로벌 이커머스 빅데이터를 분석해 시장 인사이트를 실시간 추출하는 데이터 파이프라인 기획.</p>
+                        <p class="pt-3 border-t border-gray-200"><strong
+                                class="text-black font-inter tracking-wider uppercase text-[11px]">Impact:</strong> n8n
+                            통짜 워크플로우에서 발생한 JSON 충돌(초록불의 배신)을 모듈화로 돌파. AI 토큰 과부하(429 Error)를 방어하며 리드타임을 99% 단축한 24시간 완전
+                            무인화 공정 달성.</p>
+                    </div>
+                    <div class="mb-8">
+                        <h4
+                            class="text-[11px] font-bold text-black mb-4 border-l-2 border-black pl-3 uppercase tracking-widest">
+                            MCP-Based Agentic Architecture
+                        </h4>
+                        <div
+                            class="bg-white border border-gray-100 p-1 rounded-none relative group cursor-pointer overflow-hidden sk-border">
+                            <img src="./assets/pickpilot_main.png"
+                                class="w-full h-auto object-cover transition duration-700"
+                                alt="PickPilot Architecture" />
+                        </div>
+                        <p
+                            class="mt-4 text-[13px] text-gray-500 leading-relaxed bg-gray-50 p-4 border-l-2 border-gray-200 font-light">
+                            단순 매크로(RPA)를 넘어, MCP 기반 에이전트가 API를 직접 제어하며 <strong class="text-black">[데이터 수집 ➔ AI 가공 ➔
+                                FFmpeg 멀티 렌더링]</strong>을 자율 수행하는 무결점 아키텍처입니다.
+                        </p>
+                    </div>
+                    <div class="mb-6">
+                        <h4
+                            class="text-[11px] font-bold text-black mb-4 border-l-2 border-black pl-3 uppercase tracking-widest">
+                            Dual-Track Output (Shorts & Medium)
+                        </h4>
+                        <div class="grid grid-cols-2 gap-2 h-24 md:h-32">
+                            <div
+                                class="h-full border border-gray-100 bg-gray-50 relative group cursor-pointer overflow-hidden">
+                                <img src="./assets/pickpilot5.jpg"
+                                    class="w-full h-full object-cover cursor-pointer hover:scale-105 transition duration-300"
+                                    alt="PickPilot Result 1" />
+                            </div>
+                            <div
+                                class="h-full border border-gray-100 bg-gray-50 relative group cursor-pointer overflow-hidden">
+                                <img src="./assets/pickpilot6.jpg"
+                                    class="w-full h-full object-cover cursor-pointer hover:scale-105 transition duration-300"
+                                    alt="PickPilot Result 2" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ops 2: VOC Automation -->
+                <div
+                    class="cyber-card p-8 md:p-10 flex flex-col justify-center relative overflow-hidden h-full bg-white">
+                    <div
+                        class="absolute -right-10 -top-10 text-[120px] font-inter font-black text-gray-50 pointer-events-none uppercase">
+                        AI
+                    </div>
+                    <h3
+                        class="text-xl font-bold text-black mb-2 flex justify-between items-center relative z-10 tracking-tight">
+                        AI 에이전트 연동 및 RAG 기반 인바운드 VOC 처리 자동화
+                        <span
+                            class="text-[9px] font-inter text-gray-400 border border-gray-100 px-2 py-1 uppercase tracking-wider">CX
+                            Agentic WF</span>
+                    </h3>
+                    <p
+                        class="text-black text-[10px] font-inter font-bold tracking-[0.2em] uppercase mb-6 border-b border-gray-100 pb-4 relative z-10">
+                        Zero-touch CX Operations
+                    </p>
+
+                    <!-- Core Summary Box -->
+                    <div
+                        class="bg-gray-50 border border-gray-100 p-5 text-[13px] relative z-10 mb-8 rounded-none font-light text-gray-600">
+                        <p class="mb-3">
+                            <strong class="text-black font-inter tracking-wider uppercase text-[11px]">Background & Goal:</strong>
+                            대규모 인바운드 VoC의 수작업 분류 병목을 해결하고, 사내 지식 기반 RAG 기술을 활용하여 할루시네이션 없는 응대 퀄리티 확보 및 서비스 운영 효율 극대화.
+                        </p>
+                        <p class="pt-3 border-t border-gray-200">
+                            <strong class="text-black font-inter tracking-wider uppercase text-[11px]">Impact:</strong>
+                            수작업 개입을 원천 차단한 Zero-touch 자동화 파이프라인을 구축하여, 부서 간 혼선 및 초기 대응 리드타임을 90% 이상 완벽히 단축.
+                        </p>
+                    </div>
+
+                    <!-- Main Architecture Visualization -->
+                    <div class="mb-8 relative z-10">
+                        <div
+                            class="border border-gray-100 bg-white overflow-hidden group cursor-pointer relative sk-border">
+                            <img src="./assets/ai_voc_2.png"
+                                class="w-full h-auto object-cover  transition duration-700" alt="n8n 메인 파이프라인 아키텍처" />
+                        </div>
+                        <p class="text-center text-[10px] text-gray-400 mt-3 font-inter tracking-widest uppercase">n8n &
+                            LLM 기반 VOC 라우팅 오케스트레이션 설계</p>
+                    </div>
+
+                    <!-- 3-Step Process Visualization -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+                        <!-- Step 1 -->
+                        <div class="flex flex-col gap-4">
+                            <div
+                                class="h-32 border border-gray-100 bg-white overflow-hidden group cursor-pointer relative rounded-none sk-border">
+                                <img src="./assets/ai_voc_1.png"
+                                    class="w-full h-full object-contain  transition duration-500"
+                                    alt="Step 1: Data Extraction" />
+                            </div>
+                            <div>
+                                <strong
+                                    class="text-black block mb-2 text-[10px] font-inter uppercase tracking-widest border-l-2 border-black pl-3">[STEP
+                                    1] Data Extract</strong>
+                                <p class="text-[12px] text-gray-500 leading-tight font-light">다양한 채널의 VOC 데이터에서 인텐트 분석을
+                                    위한 핵심 속성 정밀 추출.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="flex flex-col gap-4">
+                            <div
+                                class="h-32 border border-gray-100 bg-white overflow-hidden group cursor-pointer relative rounded-none sk-border">
+                                <img src="./assets/ai_voc_4.png"
+                                    class="w-full h-full object-contain  transition duration-500"
+                                    alt="Step 2: AI Intelligence" />
+                            </div>
+                            <div>
+                                <strong
+                                    class="text-black block mb-2 text-[10px] font-inter uppercase tracking-widest border-l-2 border-black pl-3">[Step
+                                    2] AI Intelligence</strong>
+                                <p class="text-[12px] text-gray-500 leading-tight font-light">RAG 기술을 접목하여 할루시네이션을 방지하고
+                                    브랜드 가이드라인에 부합하는 해결책 추출.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="flex flex-col gap-4">
+                            <div
+                                class="h-32 border border-gray-100 bg-white overflow-hidden group cursor-pointer relative rounded-none sk-border">
+                                <img src="./assets/ai_voc_3.png"
+                                    class="w-full h-full object-contain group-hover:scale-105 transition duration-300"
+                                    alt="Step 3: Dynamic Routing & Respond" />
+                            </div>
+                            <div>
+                                <strong
+                                    class="text-[#8B5CF6] block mb-1 text-xs font-inter uppercase tracking-widest border-l-2 border-[#8B5CF6] pl-2">[Step
+                                    3] Dynamic Routing & Respond</strong>
+                                <p class="text-[13px] text-gray-400 leading-tight">분석 결과에 따른 담당자 즉각 라우팅 및 알림톡/메일 자동 발송
+                                    연동으로 고객 대기 시간 최소화 및 무인 운영 완료.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [Archive] Operational Excellence -->
+    <section id="archive" class="py-24 px-6 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16">
+                <span class="text-black font-inter font-bold text-[9px] tracking-[0.3em] block mb-3 uppercase">05.
+                    Operation & Safety</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-black tracking-tighter">휴먼 에러 방어 및 시스템적 안전망 구축</h2>
+                <p class="text-gray-600 mt-6 max-w-2xl text-sm leading-relaxed font-light">
+                    시스템의 편리함보다 우선시되어야 할 것은 무결점의 신뢰입니다. 예기치 못한 에러 상황에서도 즉각적인 기술적 대응과 매뉴얼 정립을 통해 조직의 리스크 관리 역량을 입증합니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-8 max-w-3xl mx-auto">
+                <!-- Case 1: Operational Excellence -->
+                <div class="cyber-card p-10 bg-white sk-border flex flex-col h-full">
+                    <div class="flex justify-between items-start mb-8">
+                        <div>
+                            <h3 class="text-xl font-bold text-black tracking-tight">URL 오기입 수습 및 프로세스 정비</h3>
+                            <p class="text-[10px] text-gray-400 font-inter mt-2 uppercase tracking-widest">
+                                VoC Data Operations</p>
+                        </div>
+                    </div>
+                    <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed flex-1">
+                        <p><strong
+                                class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Incident:</strong>
+                            40여 개 고객사 캠페인 운영 중 발생한 URL 오기입 사고 시, 핑계 대신 UUID를 즉각 추출하여 기술팀과 협업해 최단 시간 수습.</p>
+                        <p class="pt-4 border-t border-gray-100"><strong
+                                class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Resolution:</strong>
+                            이후 팀 내 피어 리뷰 프로세스를 정착시켜 조직적 리스크 관리 역량 입증 및 재발 방지 안전망 구축.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [Fin] Outro -->
+    <section class="py-32 px-6 bg-black text-white text-center">
+        <div class="max-w-4xl mx-auto space-y-12">
+            <span class="font-inter font-bold text-[10px] tracking-[0.5em] text-[#E60012] uppercase opacity-80">Global FMCG Trade Marketer</span>
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tighter break-keep">
+                글로벌 현장 실행력과 채널 데이터 분석력으로,<br />
+                삼양식품의 새로운 글로벌 거점을 개척하겠습니다.
+            </h2>
+            <div class="pt-12 flex flex-col md:flex-row items-center justify-center gap-4 relative z-20">
+                <a href="mailto:wkdehdgus0328@gmail.com"
+                    class="group inline-flex items-center justify-center border border-white px-10 py-4 font-inter font-bold text-xs hover:bg-[#E60012] hover:border-[#E60012] hover:text-white transition duration-500 cursor-pointer w-full md:w-auto">
+                    <span class="uppercase tracking-[0.2em] mr-2">Email:</span>
+                    <span class="lowercase tracking-wider">wkdehdgus0328@gmail.com</span>
+                </a>
+                <a href="https://www.linkedin.com/in/donghyun-jang-2071593b3/" target="_blank"
+                    class="inline-flex items-center justify-center border border-gray-600 text-gray-400 px-10 py-4 font-inter font-bold text-xs tracking-[0.2em] uppercase hover:bg-white hover:border-white hover:text-black transition duration-500 cursor-pointer w-full md:w-auto">
+                    LinkedIn Profile
+                </a>
+            </div>
+            <p class="text-gray-500 font-inter text-[10px] pt-20 tracking-widest uppercase">
+                &copy; 2026 DONGHYUN JANG. SAMYANG FOODS TRADE MARKETING PORTFOLIO.
+            </p>
+        </div>
+    </section>
+
+    <!-- ★ Lightbox UI ★ -->
+    <div id="lightbox"
+        class="fixed inset-0 z-[100] bg-white/95 hidden flex-col items-center justify-center opacity-0 transition-opacity duration-300 backdrop-blur-sm">
+        <button id="lightbox-close"
+            class="absolute top-6 right-8 text-black hover:text-gray-500 text-5xl font-light transition">
+            &times;
+        </button>
+        <img id="lightbox-img" src="" alt="Enlarged view"
+            class="max-w-[90%] max-h-[90vh] object-contain border border-gray-100 shadow-none pointer-events-auto" />
+        <p class="text-gray-400 font-inter text-[10px] mt-8 tracking-[0.3em] uppercase">
+            Click to close
+        </p>
+    </div>
+
+    <!-- ★ Lightbox JS ★ -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const lightbox = document.getElementById("lightbox");
+            const lightboxImg = document.getElementById("lightbox-img");
+            const closeBtn = document.getElementById("lightbox-close");
+
+            document.body.addEventListener("click", (e) => {
+                if (e.target.tagName === "IMG" && e.target.id !== "lightbox-img") {
+                    document.body.style.overflow = "hidden";
+                    lightboxImg.src = e.target.src;
+                    lightbox.classList.remove("hidden");
+                    setTimeout(() => lightbox.classList.remove("opacity-0"), 10);
+                }
+            });
+
+            const closeLightbox = () => {
+                document.body.style.overflow = "auto";
+                lightbox.classList.add("opacity-0");
+                setTimeout(() => {
+                    lightbox.classList.add("hidden");
+                    lightboxImg.src = "";
+                }, 300);
+            };
+
+            closeBtn.addEventListener("click", closeLightbox);
+            lightbox.addEventListener("click", (e) => {
+                if (e.target === lightbox || e.target.tagName === "P")
+                    closeLightbox();
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && !lightbox.classList.contains("hidden"))
+                    closeLightbox();
+            });
+        });
+    </script>
+</body>
+
+</html>
